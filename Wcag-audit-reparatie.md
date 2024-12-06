@@ -36,3 +36,7 @@ Voor nummer 4 heb ik gekeken of de richting wanner op een logische volgorde gera
 
 ### 2e Test Screenreader
 Ik heb een screen reader test uitgevoerd op mijn site en kwam er achter dat hij helemaal niet toegankelijk is voor mensen die een screen reader gebruiken, de screen reader herkent de tekst niet en leest het ook niet wanneer je aan het tabben bent.
+
+### 3e test 
+
+### 4e test
