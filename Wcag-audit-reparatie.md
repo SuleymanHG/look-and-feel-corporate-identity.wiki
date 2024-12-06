@@ -19,5 +19,15 @@ Dit is de lijst die was gegeven voor handmatige test na de light house test.
 1. Custom controls have associated labels
 1. Custom controls have ARIA roles
 
-### Interactive controls are keyboard focusable
+### 1e test keyboard test
+**Welke punten hier te pas komen:**
+1. [Interactive controls are keyboard focusable](https://developer.chrome.com/docs/lighthouse/accessibility/interactive-element-affordance?utm_source=lighthouse&utm_medium=devtools&hl=nl)
+1. [Interactive elements indicate their purpose and state](https://developer.chrome.com/docs/lighthouse/accessibility/interactive-element-affordance?utm_source=lighthouse&utm_medium=devtools&hl=nl)
+1. [The page has a logical tab order](https://developer.chrome.com/docs/lighthouse/accessibility/logical-tab-order?utm_source=lighthouse&utm_medium=devtools&hl=nl)
+
+Ik heb bekeken wat voor testen ik moest uitvoeren met mijn keyboard. Het kwam erop neer dat ik moest kijken of ik goed kan tabben tussen interactieve elementen in mijn site en ik moest kijken of alles wel logisch verliep tijdens het tabben. 
+
+Ik heb op mijn site een handmatige test uitgevoerd waarbij ik ging tabben door de site heen, snel kwam ik er achter dat ik dit alleen kon doen op mijn navigatie, dus de foto's worden helemaal niet geselecteerd. Verder heb ik gekeken of dit wel een logische volgorde had, dat was er gelukkig wel, het gebruiken van de elementen met spatie/enter werkte ook zonder probleem.
+
+
 
