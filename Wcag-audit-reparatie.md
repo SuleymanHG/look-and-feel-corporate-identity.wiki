@@ -19,7 +19,7 @@ Dit is de lijst die was gegeven voor handmatige test na de light house test.
 1. Custom controls have associated labels
 1. Custom controls have ARIA roles
 
-### 1e Test
+### 1e Test keyboard
 **Welke punten hier te pas komen:**
 1. [Interactive controls are keyboard focusable](https://developer.chrome.com/docs/lighthouse/accessibility/interactive-element-affordance?utm_source=lighthouse&utm_medium=devtools&hl=nl)
 1. [Interactive elements indicate their purpose and state](https://developer.chrome.com/docs/lighthouse/accessibility/interactive-element-affordance?utm_source=lighthouse&utm_medium=devtools&hl=nl)
@@ -34,7 +34,5 @@ Ik heb op mijn site een handmatige test uitgevoerd waarbij ik ging tabben door d
 Voor nummer 4 heb ik gekeken of de richting wanner op een logische volgorde gerangschikt is. Dus van links naar recht of van recht naar links. Hiervoor heb ik de site even herladen en begon ik te tabben. Ik zag dat het tabben begon vanaf de linkerkant, dus gewoon volgens de normale lees volgorde.
 
 
-
-
-### 2e Test
-**Welke punten hier te pas komen:**
+### 2e Test Screenreader
+Ik heb een screen reader test uitgevoerd op mijn site en kwam er achter dat hij helemaal niet toegankelijk is voor mensen die een screen reader gebruiken, de screen reader herkent de tekst niet en leest het ook niet wanneer je aan het tabben bent.
