@@ -38,6 +38,9 @@ Voor nummer 4 heb ik gekeken of de richting wanner op een logische volgorde gera
 Ik heb een screen reader test uitgevoerd op mijn site en kwam er achter dat hij helemaal niet toegankelijk is voor mensen die een screen reader gebruiken, de screen reader herkent de tekst niet en leest het ook niet wanneer je aan het tabben bent.
 
 ### 3e test interactive elements
+Ik heb bij deze test gekeken of mijn interactive elements zoals buttons en links, duidelijk worden weergegeven, zodat er geen verwarring onstaat voor de gebruiker. Ik heb hier gekeken of de gebruikers visuele hints krijgen, waardoor ze beter begrijpen wat het element moet doen. Hier heb ik gelet of er bijvoorbeeld hover is gebruikt. 
 
+Ik heb de knoppen in het navigatie menu bekeken en ze maken allemaal gebruik van hover. de gebruiker kan zo gemakkelijk begrijpen dat er daar een link is naar een andere pagina sinds het feeback geeft wanneer je hoverd over de link.
 
 ### 4e test headings and landmarks
+Ik heb de headings en landmarks getest van de site met voiceOver zoals aangegeven in de 
