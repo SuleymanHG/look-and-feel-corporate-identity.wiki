@@ -43,4 +43,6 @@ Ik heb bij deze test gekeken of mijn interactive elements zoals buttons en links
 Ik heb de knoppen in het navigatie menu bekeken en ze maken allemaal gebruik van hover. de gebruiker kan zo gemakkelijk begrijpen dat er daar een link is naar een andere pagina sinds het feeback geeft wanneer je hoverd over de link.
 
 ### 4e test headings and landmarks
-Ik heb de headings en landmarks getest van de site met voiceOver zoals aangegeven in de 
+Ik heb de headings en landmarks getest van de site met voiceOver zoals aangegeven in het artikel [How To Do an Accessibility Review](https://web.dev/articles/how-to-review).
+
+Mijn site heeft niet veel tekst dus ik had niet veel links om te testen, voiceOver werkte voor de links, verder werkt het niet goed voor de foto's sinds die ingeladen zijn. 
